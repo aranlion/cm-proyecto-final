@@ -1,0 +1,12 @@
+# Ficheros temporales de MATLAB
+*.asv
+*.m~
+*.mat
+
+# Ficheros del sistema
+Thumbs.db
+desktop.ini
+.DS_Store
+
+# El .zip de entrega se genera al final; no se versiona
+*.zip
