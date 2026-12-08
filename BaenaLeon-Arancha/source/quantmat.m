@@ -3,7 +3,8 @@ function Xlab = quantmat(Xtrans,caliQ)
 % Dada una matriz transformada trans, la cuantiza en bloques de 8x8
 % Utiliza tablas de cuantizacion de Luminancia y Crominancia
 %  del anexo K de especificaciones ITU T.81
-% Usa escala no lineal para factor de calidad, basada en libreria IJG
+% Usa escala lineal para factor de calidad, basada en libreria IJG
+%  escalon = max(round(Qestandar*caliQ/100), 1)
 
 % Entradas:
 %  Xtrans: Matriz transformada de la imagen ampliada para 8x8 

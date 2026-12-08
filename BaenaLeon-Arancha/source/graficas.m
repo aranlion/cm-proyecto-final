@@ -1,5 +1,5 @@
 % GRAFICAS MSE vs RC
-%
+
 %  - Lee los CSV que genera bateria.m (carpeta 'resultados')
 %  - Dibuja con semilogy (eje Y: MSE en escala logaritmica, eje X: RC (%))
 %    la curva de Huffman por defecto y la de Huffman a medida, con el
@@ -9,6 +9,11 @@
 %     3. Estudio del tamano: Prop02 (640x480) frente a Prop02_1024 (1024x768)
 %  - Guarda cada grafica como PNG en 'resultados/graficas'
 
+% Formato de las lineas (tercer argumento de semilogy):
+%  'r+-.' = rojo (r), marcador + y linea de trazo y punto (-.)
+%  'g+--' = verde (g), marcador + y linea discontinua (--)
+%  'm*-.' y 'b*--' = magenta y azul con marcador *, para la imagen grande
+ 
 %% 1. Configuracion
 
 salida='resultados'; % Carpeta con los CSV
@@ -70,6 +75,10 @@ disp('Graficas terminadas');
 function dibuja(T, titulo, fichero)
 % Dibuja las curvas dflt (rojo) y custom (verde) de la tabla T
 % y guarda la figura en el archivo PNG 'fichero'
+% Entradas:
+%  T: tabla con columnas caliQ, MSE_dflt, RC_dflt, MSE_custom, RC_custom
+%  titulo: primera linea del titulo de la grafica
+%  fichero: ruta del PNG donde se guarda
 figure;
 semilogy(T.RC_dflt,  T.MSE_dflt,  'r+-.'); hold on
 semilogy(T.RC_custom,T.MSE_custom,'g+--');

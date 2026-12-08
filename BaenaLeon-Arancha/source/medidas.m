@@ -1,3 +1,5 @@
+% Caracteristicas de las imagenes 
+
 %  - Calcula para cada imagen, sobre la luminancia Y:
 %     - H(Y): entropia del histograma de Y (bits/pixel)
 %     - varAC: varianza de los coeficientes AC de la DCT 8x8 de Y
@@ -27,6 +29,7 @@ varAC=zeros(numel(imgs),1);
 
 for i=1:numel(imgs)
     % Lee la imagen y la pasa a YCbCr (dimensiones ampliadas a multiplos de 8)
+    %  Xamp: imagen YCbCr ampliada; m, n: alto y ancho originales
     [X, Xamp, tipo, m, n]=imlee(strcat(imgs{i},'.bmp'));
     ancho(i)=n;
     alto(i)=m;

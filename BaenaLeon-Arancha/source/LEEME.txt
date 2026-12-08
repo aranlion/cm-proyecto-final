@@ -1,0 +1,41 @@
+BaenaLeon-Arancha / source
+Proyecto final de Compresión Multimedia: compresión de imágenes basada en DCT, estudio experimental
+Autora: Arancha Baena León. Curso 2026/2027
+
+1. COMPRESORES DE LA PRÁCTICA 4
+   jcom_dflt.m, jdes_dflt.m       Compresor y descompresor con tablas Huffman por defecto (ITU T.81).
+                                  Generan <imagen>.hud y <imagen>_des_def.bmp
+   jcom_custom.m, jdes_custom.m   Compresor y descompresor con tablas Huffman a medida.
+                                  Generan <imagen>.huc y <imagen>_des_cus.bmp
+   EncodeScans_custom.m, DecodeScans_custom.m,
+   HufCodTables_custom.m, HufDecodTables_custom.m
+                                  Funciones auxiliares de la versión a medida.
+   Uso:  RC = jcom_dflt('Prop02.bmp', 100);   [MSE, RC] = jdes_dflt('Prop02.hud');
+         RC = jcom_custom('Prop02.bmp', 100); [MSE, RC] = jdes_custom('Prop02.huc');
+
+2. LIBRERÍA DE LA ASIGNATURA 
+   imlee, imdct, imidct, quantmat, desquantmat, scan, invscan, CollectScan,
+   EncodeScans_dflt, DecodeScans_dflt, huffdflt, HSpecTables, etc.
+
+3. PROGRAMAS DEL ESTUDIO EXPERIMENTAL
+   bateria.m    Comprime y descomprime las 16 imágenes con los 9 factores de calidad y los
+                dos compresores. Guarda resultados/<imagen>.csv y copia los ficheros de
+                caliQ 50, 100 y 500 en resultados/caliQ_50, caliQ_100 y caliQ_500.
+   medidas.m    Entropía de la luminancia y varAC de cada imagen -> resultados/medidas.csv
+   tablas.m     Tablas resumen de la memoria -> resultados/tablas/
+   graficas.m   Gráficas MSE frente a RC -> resultados/graficas/
+   Orden de ejecución: bateria, medidas, tablas, graficas.
+
+4. IMÁGENES
+   NB0101, NB0121, NB0211, NB0591, NB0621, NB0771, NB0781, NB0811, NB0821, NB1351, NB1451, NB1471
+       Banco RGB-BMP Steganalysis Dataset, colección NRC-BMP. https://doi.org/10.17632/sp4g8h7v8k.1
+   Prop01, Prop02, Prop03, Prop02_1024
+       Fotografías propias (Apple ProRAW convertidas a BMP de 24 bits, ver Anexo de la memoria)
+   Img03
+       Imagen de la librería pero usada solo para la verificación con el guión
+
+5. CARPETAS
+   resultados/   Resultados de la batería, tablas, gráficas y ficheros comprimidos y descomprimidos
+                 de los factores de calidad fijos (50, 100 y 500)
+   seleccion/    Programas en Python usados para medir y filtrar las imágenes del banco
+                 (implementación con la asistencia de Claude)

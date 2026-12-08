@@ -56,11 +56,13 @@ for i=1:numel(imgs)
         [MSEd,RCd]=jdes_dflt(strcat(name,'.hud'));
         close all  % jdes abre 2 figuras en cada llamada
  
-        % Huffman a medida
+        % Huffman a medida: comprime <imagen>.bmp -> <imagen>.huc
+        % y descomprime <imagen>.huc -> <imagen>_des_cus.bmp
         jcom_custom(strcat(name,'.bmp'),Q(k));
         [MSEc,RCc]=jdes_custom(strcat(name,'.huc'));
         close all
- 
+
+        % Guarda los cuatro resultados en la fila k
         R(k,:)=[Q(k) MSEd RCd MSEc RCc];
  
         % 2.3 Copia los archivos de los factores fijos

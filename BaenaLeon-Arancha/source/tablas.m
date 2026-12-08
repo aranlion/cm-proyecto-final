@@ -1,3 +1,5 @@
+%  Tablas resumen para la memoria 
+
 %  - Lee los CSV de bateria.m y medidas.m (carpeta 'resultados')
 %  - Genera tres tablas en 'resultados/tablas':
 %     1. tabla_imagenes.csv: una fila por imagen con sus medidas (H(Y),
@@ -5,6 +7,9 @@
 %     2. tabla_grupos.csv: media de cada grupo para cada caliQ
 %     3. tabla_tamano.csv: Prop02 (640x480) frente a Prop02_1024 (1024x768)
 %  - En todas, dRC = RC_custom - RC_dflt (puntos porcentuales)
+%    lo que gana el compresor a medida respecto al de por defecto
+%  - Solo se guarda un MSE, porque MSE_dflt y MSE_custom son siempre
+%    iguales (Huffman no pierde informacion)
 
 %% 1. Configuracion
 

@@ -1,5 +1,6 @@
 function [MSE,RC]=jdes_custom(fname)
 
+% jdes_custom: Descompresor JPEG con tablas Huffman a medida (leidas del archivo)
 %  - Se basa en la segunda mitad de jcomdes (libreria)
 %  - Aplica tablas Huffman a medida, almacenadas en el archivo
 %  - Lee un archivo comprimido *.huc

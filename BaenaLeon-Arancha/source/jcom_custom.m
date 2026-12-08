@@ -1,5 +1,6 @@
 function RC=jcom_custom(fname, caliQ)
 
+% jcom_custom: Compresor JPEG con tablas Huffman a medida para cada imagen
 %  - Se basa en la primera mitad de jcomdes (libreria)
 %  - Aplica tablas Huffman a medida, calculadas con las frecuencias de la imagen
 %  - Genera y almacena un archivo comprimido *.huc

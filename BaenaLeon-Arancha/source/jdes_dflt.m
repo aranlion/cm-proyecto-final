@@ -1,5 +1,6 @@
 function [MSE,RC]=jdes_dflt(fname)
 
+% jdes_dflt: Descompresor JPEG con tablas Huffman por defecto (ITU T.81)
 %  - Se basa en la segunda mitad de jcomdes (libreria)
 %  - Aplica tablas Huffman por defecto
 %  - Lee un archivo comprimido *.hud

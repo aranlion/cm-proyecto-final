@@ -1,5 +1,6 @@
 function RC=jcom_dflt(fname,caliQ)
 
+% jcom_dflt: Compresor JPEG con tablas Huffman por defecto (ITU T.81)
 %  - Se basa en la primera mitad de jcomdes (libreria)
 %  - Aplica tablas Huffman por defecto
 %  - Genera y almacena un archivo comprimido *.hud
